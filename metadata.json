@@ -1,0 +1,5 @@
+{
+  "name": "MediSync - Medical Management System",
+  "description": "A comprehensive web application for managing medical inventory, tracking sales, and generating reports. Features include low stock alerts, expiration tracking, and profit/loss analysis.",
+  "requestFramePermissions": []
+}
